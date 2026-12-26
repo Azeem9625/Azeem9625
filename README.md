@@ -70,15 +70,6 @@ Backend Development • Data Structures & Algorithms • Competitive Programming
 
 ---
 
-## GitHub Activity
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=Azeem9625&show_icons=true&theme=github_dark&hide_border=true" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Azeem9625&layout=compact&theme=github_dark&hide_border=true" width="40%" />
-</p>
-
----
-
 <p align="center">
 Learning consistently. Building practical software. Improving every day.
 </p>
