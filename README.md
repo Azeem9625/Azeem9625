@@ -9,6 +9,11 @@ Computer Science Undergraduate @ DTU | Aspiring Software Engineer
 Backend Development • Data Structures & Algorithms • Competitive Programming
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/azeem-khan-023375313/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/azeemkhanleetcode/"><img src="https://img.shields.io/badge/LeetCode-282828?style=for-the-badge&logo=leetcode&logoColor=FFA116" alt="LeetCode" /></a>
+</p>
+
 ---
 
 ## About Me
